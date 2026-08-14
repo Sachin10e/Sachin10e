@@ -80,3 +80,12 @@ Responsive pet-care platform for dog breed discovery, comparison, services, and 
 ## Certifications
 
 * **Salesforce Certified Platform Developer I**
+---
+
+## Current Focus
+
+* Strengthening **Java and Data Structures & Algorithms**
+* Building scalable **full-stack web applications**
+* Exploring **AI/LLM application development and RAG**
+* Improving **SQL, database design, and backend development**
+* Preparing for **software development opportunities**
