@@ -75,3 +75,8 @@ Responsive pet-care platform for dog breed discovery, comparison, services, and 
 **Tech:** React · TypeScript · Vite · Tailwind CSS · TanStack Query · Google Maps · Vitest · Playwright
 
 [Live Demo](https://all-about-dogs-100.vercel.app)
+---
+
+## Certifications
+
+* **Salesforce Certified Platform Developer I**
