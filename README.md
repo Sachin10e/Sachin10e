@@ -89,3 +89,11 @@ Responsive pet-care platform for dog breed discovery, comparison, services, and 
 * Exploring **AI/LLM application development and RAG**
 * Improving **SQL, database design, and backend development**
 * Preparing for **software development opportunities**
+---
+
+## Connect With Me
+
+* **LinkedIn:** [Sachin Ellakar](https://www.linkedin.com/in/sachin-ellakar/)
+* **GitHub:** [@Sachin10e](https://github.com/Sachin10e)
+* **Email:** [ellekarsachinellekar@gmail.com](mailto:ellekarsachinellekar@gmail.com)
+* **Featured Project:** [ExamArena](https://examarena-in.vercel.app)
