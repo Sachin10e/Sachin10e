@@ -42,3 +42,36 @@ I build practical web applications and AI-powered solutions, with a focus on ful
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-412991?style=flat-square)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
+---
+
+## Featured Projects
+
+### [ExamArena](https://github.com/Sachin10e/Exam-Arena)
+
+AI-powered exam preparation platform built with Next.js, React, TypeScript, Gemini, and Supabase.
+
+* AI-generated study plans, quizzes, and flashcards
+* RAG-based document processing and semantic retrieval
+* Interactive knowledge graph for topic relationships
+* SM-2 spaced repetition system
+* Authentication and persistent user data with Supabase
+* Deployed on Vercel
+
+**Tech:** Next.js · React · TypeScript · Gemini · RAG · Supabase · PostgreSQL · Vercel
+
+[Live Demo](https://examarena-in.vercel.app)
+
+### [All About Dogs](https://github.com/Sachin10e/All-About-Dogs)
+
+Responsive pet-care platform for dog breed discovery, comparison, services, and AI-assisted pet care.
+
+* 180+ dog breed information and comparison
+* Multi-criteria search and filtering
+* Location-based pet service discovery
+* Appointment booking workflows
+* AI-powered pet care assistant
+* Unit, integration, and end-to-end testing
+
+**Tech:** React · TypeScript · Vite · Tailwind CSS · TanStack Query · Google Maps · Vitest · Playwright
+
+[Live Demo](https://all-about-dogs-100.vercel.app)
