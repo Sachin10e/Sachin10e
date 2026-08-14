@@ -84,7 +84,7 @@ AI-powered exam preparation platform designed around personalized study workflow
 
 `Next.js` `React` `TypeScript` `Gemini` `RAG` `Supabase`
 
-[**Repository →**](https://github.com/Sachin10e/Exam-Arena) · [**Live Demo →**](https://examarena-in.vercel.app)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Repository →**](https://github.com/Sachin10e/Exam-Arena)&nbsp;&nbsp;&nbsp;&nbsp; ·&nbsp;&nbsp;&nbsp;&nbsp; [**Live Demo →**](https://examarena-in.vercel.app)
 
 </td>
 
@@ -106,7 +106,7 @@ Responsive pet-care platform focused on dog breed discovery and pet services.
 
 `React` `TypeScript` `Vite` `Tailwind` `Google Maps`
 
-[**Repository →**](https://github.com/Sachin10e/All-About-Dogs) · [**Live Demo →**](https://all-about-dogs-100.vercel.app)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Repository →**](https://github.com/Sachin10e/All-About-Dogs)&nbsp;&nbsp;&nbsp;&nbsp;     · &nbsp;&nbsp;&nbsp;&nbsp;    [**Live Demo →**](https://all-about-dogs-100.vercel.app)
 
 </td>
 </tr>
